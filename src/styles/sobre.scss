@@ -1,0 +1,22 @@
+.sobre {
+
+    padding: 5.6vw;
+    
+    &__container {
+        max-width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    &__image {
+        max-width: 800px;
+        margin: 0 auto;
+        border-radius: 5px;
+    }
+    
+    .title {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+}

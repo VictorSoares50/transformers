@@ -1,0 +1,29 @@
+@use 'variaveis';
+
+.header {
+
+    background-color: variaveis.$corDeFundo;
+    position: sticky;
+    left: 0;
+    top: 0;
+
+    &__container {
+        padding: 5px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    img {
+        height: 80px;
+    }
+
+    &__links {
+
+        display: flex;
+        &__item {
+            margin: 5px;
+            
+        }
+    }
+}
