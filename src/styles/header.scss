@@ -1,12 +1,27 @@
 @use 'variaveis';
 
 .header {
-
-    background-color: variaveis.$corDeFundo;
+    max-width: 100%;
+    background-color: variaveis.$cardFundo;
     position: sticky;
     left: 0;
     top: 0;
+    transition: background-color .5s ease;
     z-index: 1;
+    border-radius: 5px;
+
+    &--is-hidden {
+        background-color: transparent;
+        transition: background-color .5s ease;
+
+        .header {
+            &__logo {
+                opacity: 0;
+                visibility: hidden;
+                transition: opacity .5s ease;
+            }
+        }
+    }
 
     &__container {
         padding: 5px 20px;
@@ -15,8 +30,12 @@
         align-items: center;
     }
 
-    img {
+    &__logo {
         height: 80px;
+
+        @media (max-width: 768px) {
+            height: 30px;
+        }
     }
 
     &__links {
@@ -24,6 +43,15 @@
         display: flex;
         &__item {
             margin: 5px;
+
+            .button {
+            @media (max-width: 768px) {
+            font-size: 13px;
+            padding: 5px 5px;
+            height: 30px;
+            letter-spacing: 0;
+            }
+        }
             
         }
     }

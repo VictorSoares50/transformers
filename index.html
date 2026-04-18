@@ -12,27 +12,27 @@
 <body>
     <header class="header">
         <div class="header__container">
-            <img src="./src/images/clipart3500505.png" alt="logo do transformers">
+            <img class="header__logo" src="./dist/images/clipart3500505.png" alt="logo do transformers">
             <ul class="header__links">
                 <li class="header__links__item">
-                    <a class="button" href="#">sobre</a>
+                    <a  class="button" href="#secao1">sobre</a>
                 </li>
                 <li class="header__links__item">
-                    <a class="button button--red" href="#">personagens</a>
+                    <a  class="button button--red" href="#secao2">personagens</a>
                 </li>
                 <li class="header__links__item">
-                    <a class="button" href="#">FAQ</a>
+                    <a  class="button" href="#secao3">FAQ</a>
                 </li>
             </ul>
         </div>
     </header>
-    <section class="sobre">
+    <section class="sobre" id="secao1">
         <div class="sobre__container">
 
-        <img class="sobre__image" src="./src/images/transformers__logo.webp" alt="banner do filme transformers o início">
+        <img class="sobre__image" src="./dist/images/transformers__logo.webp" alt="banner do filme transformers o início">
 
         <h1 class="title-section">
-            Transformers o início
+            Transformers: o início
         </h1>
 
         <p class="text">
@@ -40,13 +40,13 @@
         </p>
         </div>
     </section>
-    <section class="personagens">
+    <section class="personagens" id="secao2">
         <h1 class="title-section">
             personagens
         </h1>
         <div class="personagens__list">
         <div class="card">
-            <img src="./src/images/sentinel.png" alt="Sentinel Prime">
+            <img src="./dist/images/sentinel.png" alt="Sentinel Prime">
             <div class="card__content">
                 <h2 class="card__title">
                     Sentinel Prime
@@ -57,7 +57,7 @@
             </div>
         </div>
         <div class="card">
-            <img src="./src/images/b-17.jpg" alt="Bumblebee">
+            <img src="./dist/images/b-17.jpg" alt="Bumblebee">
             <div class="card__content">
                 <h2 class="card__title">
                     Bumblebee
@@ -68,7 +68,7 @@
             </div>
         </div>
         <div class="card">
-            <img src="./src/images/elita-1.jpeg" alt="Elita-1">
+            <img src="./dist/images/elita-1.jpeg" alt="Elita-1">
             <div class="card__content">
                 <h2 class="card__title">
                     Elita-1
@@ -79,7 +79,7 @@
             </div>
         </div>
         <div class="card">
-            <img src="./src/images/megatron.webp" alt="Megatron">
+            <img src="./dist/images/megatron.webp" alt="Megatron">
             <div class="card__content">
                 <h2 class="card__title">
                     Megatron (D-16)
@@ -90,7 +90,7 @@
             </div>
         </div>
         <div class="card">
-            <img src="./src/images/orion.jpg" alt="Orion Pax">
+            <img src="./dist/images/orion.jpg" alt="Orion Pax">
             <div class="card__content">
                 <h2 class="card__title">
                     Orion Pax
@@ -101,7 +101,7 @@
             </div>
         </div>
         <div class="card">
-            <img src="./src/images/star.jpg" alt="StarScream">
+            <img src="./dist/images/star.jpg" alt="StarScream">
             <div class="card__content">
                 <h2 class="card__title">
                     StarScream
@@ -111,30 +111,46 @@
                 </p>
             </div>
         </div>
-        <div class="card">
-            <img src="./src/images/shock.webp" alt="Shockwave">
-            <div class="card__content">
-                <h2 class="card__title">
-                    Shockwave
-                </h2>
-                <p class="card__text">
-                    Ele era um dos principais tenentes de Starscream, tem opiniões fortes sobre a estrutura da Alta Guarda e está mais do que pronto para agir de acordo com elas... embora o uso seletivo da violência tenda a ser eficaz para persuadi-lo a pensar o contrário.
-                </p>
-            </div>
-        </div>
-        <div class="card">
-            <img src="./src/images/arach.jpeg" alt="Airachnid">
-            <div class="card__content">
-                <h2 class="card__title">
-                    Airachnid
-                </h2>
-                <p class="card__text">
-                    Airachnid é uma executora cruel, perversa, fria, sádica e violenta, cuja única preocupação é manter o domínio corrupto de Sentinel Prime sobre a Cidade de Iacon. Ela pune aqueles que ultrapassam os limites quando recebe ordens para isso e nunca abandona Sentinel Prime, a menos que seja enviada para matar.
-                </p>
-        </div>
-        </div>
         </div>
     </section>
-    
+    <section class="faq" id="secao3">
+        <h1 class="title-section">
+            FAQ
+        </h1>
+        <ul class="faq__questions">
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Por onde assisto Transformers: O início?
+                </div>
+                <div class="faq__questions__item__asnwer text">
+                    • O filme já estava disponível na SkyShowtime, mas a partir de 3 de março de 2026 ele também integra o catálogo da Netflix em diversos países, incluindo o Brasil
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    qual a ordem cronológica dos filmes?
+                </div>
+                <div class="faq__questions__item__asnwer text">
+                    • A ordem cronológica dos filmes de Transformers começa com a animação Transformers: O Início (2024), seguida por Bumblebee (2018) e O Despertar das Feras (2023), que servem como prequels/reboot.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Transformers: O início é bom?
+                </div>
+                <div class="faq__questions__item__asnwer text">
+                • Transformers One (Transformers: O Início) é muito bem avaliado, considerado um dos melhores filmes da franquia. A animação destaca-se pela história de origem de Optimus Prime e Megatron, com visuais deslumbrantes de Cybertron, ação intensa e um tom divertido e emocionante. É recomendado para fãs antigos e para o público infantil.
+            </li>
+        </ul>
+</section>
+<section class="footer">
+    <footer class="footer__content">
+        <p class="text-footer">
+            © 2026 - todos os direitos reservados
+        </p>
+    </footer>
+</section>
+
+<script src="./dist/js/main.js"></script>    
 </body>
 </html>

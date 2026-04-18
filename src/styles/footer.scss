@@ -1,0 +1,17 @@
+@use 'variaveis';
+
+.footer {
+    background-color: variaveis.$cardFundo;
+    border-radius: 5px;
+    
+    &__content {
+        padding: 10px;
+
+    }
+}
+
+.text-footer {
+    color: gray;
+    font-size: 15px;
+    font-family: Roboto;
+}
