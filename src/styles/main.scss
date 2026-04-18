@@ -1,6 +1,7 @@
 @use 'header';
 @use 'variaveis';
 @use 'sobre';
+@use 'personagens';
 
 * {
     margin: 0;
@@ -8,6 +9,12 @@
     box-sizing: border-box;
     list-style: none;
     font-family: Roboto, sans-serif;
+}
+
+@mixin title($fontSize: 50px) {
+    font-size: $fontSize;
+    font-family: Transformers, sans-serif;
+    color: variaveis.$corTextoPrincipal;
 }
 
 @font-face {
@@ -50,10 +57,11 @@ body {
 
 }
 
-.title {
-    font-family: Transformers, sans-serif;
-    color: variaveis.$corTextoPrincipal;
-    font-size: 60px;
+.title-section {
+    @include title();
+
+    margin-top: 50px;
+    margin-bottom: 50px;
 
 }
 

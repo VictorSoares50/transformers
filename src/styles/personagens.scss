@@ -1,0 +1,50 @@
+@use 'variaveis';
+
+.personagens {
+    padding: 5.6vw;
+    text-align: center;
+    width: 100%;
+
+    &__list {
+        margin-top: 20px;
+        margin-bottom: 40px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+    
+    .card {
+        width: 320px;
+        background-color: variaveis.$cardFundo;
+        border-radius: 10px;
+        overflow: hidden;
+        transition: all 0.4s ease;
+        cursor: pointer;
+
+        &:hover {
+        transform: scale(1.08);
+        }
+        
+        &__title {
+            color: variaveis.$corTextoPrincipal;
+            font-family: Transformers;
+            font-size: 30px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        &__text {
+            font-size: 15px;
+            color: variaveis.$corTextoSecundario;
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+    }
+
+}
